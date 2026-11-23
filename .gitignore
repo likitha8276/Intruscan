@@ -34,8 +34,10 @@ scratch/
 .streamlit/secrets.toml
 
 smoke/
-incidents.db
-scored_flows.jsonl
+/incidents.db
+/scored_flows.jsonl
+*.db-shm
+*.db-wal
 pilot_benign.py
 *.bak_ft
 dashboard/app_backup.py
